@@ -1,0 +1,68 @@
+CSS
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: 'Poppins', 'Trebuchet MS', sans-serif;
+  color: #113551;
+  min-height: 100vh;
+  background-color: #05064b;
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(173, 232, 255, 0.25) 0%, rgba(173, 232, 255, 0.05) 35px, transparent 37px),
+    radial-gradient(circle at 88% 35%, rgba(173, 232, 255, 0.22) 0%, rgba(173, 232, 255, 0.04) 55px, transparent 57px),
+    radial-gradient(circle at 15% 75%, rgba(173, 232, 255, 0.2) 0%, rgba(173, 232, 255, 0.04) 45px, transparent 47px),
+    radial-gradient(circle at 85% 80%, rgba(173, 232, 255, 0.25) 0%, rgba(173, 232, 255, 0.05) 30px, transparent 32px),
+    linear-gradient(180deg, #0d3b66 0%, #061a2e 100%);
+}
+
+h1 {
+  color: #c0e6ed;
+  text-align: center;
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #10114e;
+  border-bottom: 1px solid rgba(155, 231, 255, 0.25);
+  padding-bottom: 6px;
+  margin-top: 28px;
+}
+
+p, ul {
+  max-width: 720px;
+  margin: 14px auto;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+h2 {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  display: inline-block;
+  color: #061a2e;
+  background-color: #7ee8fa;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+a:hover {
+  background-color: #ffffff;
+}
+
+img {
+  display: block;
+  max-width: 450px;
+  width: 90%;
+  margin: 25px auto;
+  border-radius: 18px;
+  border: 2px solid rgba(126, 232, 250, 0.4);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
