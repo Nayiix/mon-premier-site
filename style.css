@@ -66,3 +66,8 @@ img {
   border: 2px solid rgba(126, 232, 250, 0.4);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
+h3 {
+  max-width: 720px;
+  margin: 22px auto 10px auto;
+  color: #7babce;
+}
